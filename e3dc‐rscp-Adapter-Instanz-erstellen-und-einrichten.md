@@ -1,4 +1,11 @@
 ### Einstellungen Instanz e3dc-rscp Adapter  
+ \
+Einstellungen e3dc-rscp Instanz öffnen:  
+ \
+![grafik](https://github.com/user-attachments/assets/1559b568-d145-4c68-b1d7-d9167a7928f1)  
+ \
+
+
 ![grafik](https://github.com/user-attachments/assets/d3bcf197-1233-4ade-86cd-6ac98f930657) $\textsf{\color{red}{Wichtig ist hier die Einstellung SET\\_POWER Wiederholintervall [s] unbedingt auf 0 einstellen.}}$
  
 
