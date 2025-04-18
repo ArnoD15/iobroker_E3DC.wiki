@@ -1,4 +1,4 @@
-# Anleitung Charge-Control
+
 
 ### Ziel der Steuerung ist:
 Mit der Steuerung soll erreicht werden, dass der Batteriespeicher möglichst schonend geladen wird, um die Lebensdauer zu erhöhen
