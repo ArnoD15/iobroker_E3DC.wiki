@@ -1,1 +1,1 @@
-Welcome to the iobroker_E3DC wiki!
+Welcome to the Charge-Control wiki!
