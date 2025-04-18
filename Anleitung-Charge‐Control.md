@@ -7,7 +7,7 @@ Mit der Steuerung soll erreicht werden, dass der Batteriespeicher möglichst sch
 * Möglichst niedrige, gleichmäßige Ladeleistung beim Laden.
 * PV-Überschuss soll gespeichert werden, um nicht in die 70 % Abriegelung zu kommen.
 * Bei Überschreitung WR Begrenzung soll Überschuss in die Batterie gespeichert werden.
-### ioBroker:
+### Adapter ioBroker:
 Es werden folgende Adapter für das Skript Charge-Control benötigt:
 
 ![grafik](https://github.com/user-attachments/assets/3564947c-0cce-48f9-9b0b-30a8a3b4bb85)
