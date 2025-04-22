@@ -83,7 +83,19 @@ Hier ein neues Diagramm erstellen und einen Ausagekräftigen Namen vergeben z.B.
 Die Einstellungen für das PV-Diagramm sind nur Beispiele und können natürlich individuell angepasst werden.  
  \
  \
-Einstellungen im Reiter Eingangsdaten:
+Einstellungen im Reiter Eingangsdaten.  
+Hier müssen unter ID von oben nach unten folgende Objekt-IDs ausgewählt werden, wenn vorhanden:  
+ \
+* e3dc-rscp.0.EMS.POWER_HOME
+* 3dc-rscp.0.EMS.POWER_BAT
+* e3dc-rscp.0.EMS.POWER_PV
+* e3-rscp.0.EMS.POWER_GRIDdc
+* e3dc-rscp.0.EMS.BAT_SOC
+* 0_userdata.0.E3DC_Wallbox.Allgemein.WallboxLeistungAktuell
+* e3dc-rscp.0.EMS.STATUS_4
+* e3dc-rscp.0.EMS.STATUS_7
+* modbus.2.holdingRegisters.40  
+ \
 ![grafik](https://github.com/user-attachments/assets/c43a3dbd-4332-4234-afc9-2bc33005fa46)  
  \
  \
