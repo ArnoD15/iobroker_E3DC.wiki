@@ -146,7 +146,7 @@ Reiter Zeit und Optionen haben bei allen drei Diagramme die gleiche Einstellung:
 
 ![grafik](https://github.com/user-attachments/assets/7560eca4-8c01-469b-8ccb-e50e66998c4c)<br><br>
  
-
+****
 
 
 
