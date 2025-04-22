@@ -131,8 +131,7 @@ Wenn ein Reiter bei den Bildern fehlt, dann weil dort keine Einstellungen vorgen
  \
 Einstellungen Flot:  
 
-1.Diagramm: 
-
+1.Diagramm:
 * e3dc-rscp.0.PVI.PVI_0.String_0.DC_VOLTAGE
 * e3dc-rscp.0.PVI.PVI_0.String_1.DC_VOLTAGE
 
