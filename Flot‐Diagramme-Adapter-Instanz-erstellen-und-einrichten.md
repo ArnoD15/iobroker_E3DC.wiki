@@ -104,15 +104,13 @@ Hier müssen unter ID (von oben nach unten) folgende Objekt-IDs ausgewählt werd
  \
  \
 Einstellungen im Reiter Markierungen:  
-![grafik](https://github.com/user-attachments/assets/c281c396-8f63-47a4-91bd-982312358f34)  
- \
- \
+![grafik](https://github.com/user-attachments/assets/c281c396-8f63-47a4-91bd-982312358f34)<br><br><br>
+
 Einstellungen im Reiter Zeit:  
-![grafik](https://github.com/user-attachments/assets/450f77dc-4309-491c-b4d0-f9b249152bb7)  
- \
- \
+![grafik](https://github.com/user-attachments/assets/450f77dc-4309-491c-b4d0-f9b249152bb7)<br><br><br>  
+
 Einstellungen im Reiter Optionen:  
-![grafik](https://github.com/user-attachments/assets/1e5eb917-8f1b-4aae-91ab-d0f5cc669185)<br><br>
+![grafik](https://github.com/user-attachments/assets/1e5eb917-8f1b-4aae-91ab-d0f5cc669185)<br><br><br>
 
 1. Mit dem Button Vorschau aktualisieren, kann man sich nach jeder Änderung eine aktuelle Vorschau erstellen lassen.  
 2. Wenn dann alles eingestellt ist, auf Speichern klicken und 3. den Link in der Mitte kopieren  
