@@ -60,22 +60,64 @@ Das muss jetzt für folgende Objekt-ID's wiederholt werden, wenn vorhanden:
 * e3dc-rscp.0.EMS.STATUS_7
 * e3dc-rscp.0.PVI.PVI_0.Phase_0.AC_POWER
 * e3dc-rscp.0.PVI.PVI_0.Phase_1.AC_POWER
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* e3dc-rscp.0.PVI.PVI_0.Phase_2.AC_POWER
+* e3dc-rscp.0.PVI.PVI_0.String_0.DC_POWER
+* e3dc-rscp.0.PVI.PVI_0.String_0.DC_VOLTAGE
+* e3dc-rscp.0.PVI.PVI_0.String_1.DC_POWER
+* e3dc-rscp.0.PVI.PVI_0.String_1.DC_VOLTAGE
+* e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.00
+* e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.01
+* e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.02
+* e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.03  
+ \
+ \
+Wenn alle aktiviert wurden, dann zu der Flot Instanz wechseln und den Flot Editor öffnen, indem mann auf den Pfeil klickt:  
+ \
+![grafik](https://github.com/user-attachments/assets/c7d76d37-18cd-40bb-bd62-b701aec6bd2a)  
+ \
+ \
+Hier ein neues Diagramm erstellen und einen Ausagekräftigen Namen vergeben z.B. PV Leistung für das PV-Diagramm:  
+![grafik](https://github.com/user-attachments/assets/9c6cf60e-ca17-48f4-8873-e04ec665fc45)  
+ \ 
+ \
+Die Einstellungen für das PV-Diagramm sind nur Beispiele und können natürlich individuell angepasst werden.  
+ \
+ \
+Einstellungen im Reiter Eingangsdaten:
+![grafik](https://github.com/user-attachments/assets/c43a3dbd-4332-4234-afc9-2bc33005fa46)  
+ \
+ \
+Einstellungen im Reiter Markierungen:  
+![grafik](https://github.com/user-attachments/assets/c281c396-8f63-47a4-91bd-982312358f34)  
+ \
+ \
+Einstellungen im Reiter Zeit:  
+![grafik](https://github.com/user-attachments/assets/450f77dc-4309-491c-b4d0-f9b249152bb7)  
+ \
+ \
+Einstellungen im Reiter Optionen:  
+![grafik](https://github.com/user-attachments/assets/1e5eb917-8f1b-4aae-91ab-d0f5cc669185)  
+ \
+ \
+1. Mit dem Button Vorschau aktualisieren, kann man sich nach jeder Änderung eine aktuelle Vorschau erstellen lassen.  
+2. Wenn dann alles eingestellt ist, auf Speichern klicken und 3. den Link in der Mitte kopieren  
+Darauf achten das auch der ganze Link kopiert wird, da dieser sehr lang ist, muss nach unten gescrollt werden:  
+ \
+ \
+![grafik](https://github.com/user-attachments/assets/4ebbcf94-c5c4-4514-91fd-31396599af3a)  
+ \
+ \
+Jetzt zum VIS.Editor wechseln und die View 28_E3DC_PV_Diagramm öffnen auf das Widget basic - iFrame klicken und den Link bei Quelle einfügen:  
+ \
+![grafik](https://github.com/user-attachments/assets/2937ed09-1773-4d5d-b7d8-66bd62fc7969)
+
+ 
+
+
+
+
+
+  
 
 
 
