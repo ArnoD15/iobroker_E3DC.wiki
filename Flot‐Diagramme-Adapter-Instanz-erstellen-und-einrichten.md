@@ -114,9 +114,10 @@ Einstellungen im Reiter Zeit:
 Einstellungen im Reiter Optionen:  
 ![grafik](https://github.com/user-attachments/assets/1e5eb917-8f1b-4aae-91ab-d0f5cc669185)  
 
-1 Mit dem Button Vorschau aktualisieren, kann man sich nach jeder Änderung eine aktuelle Vorschau erstellen lassen.  
-2 Wenn dann alles eingestellt ist, auf Speichern klicken und 3 den Link in der Mitte kopieren  
-Darauf achten das auch der ganze Link kopiert wird, da dieser sehr lang ist, muss nach unten gescrollt werden:  
+1. Mit dem Button Vorschau aktualisieren, kann man sich nach jeder Änderung eine aktuelle Vorschau erstellen lassen.  
+2. Wenn dann alles eingestellt ist, auf Speichern klicken und 3. den Link in der Mitte kopieren  
+Darauf achten das auch der ganze Link kopiert wird, da dieser sehr lang ist, muss nach unten gescrollt werden:
+  
  \
 ![grafik](https://github.com/user-attachments/assets/4ebbcf94-c5c4-4514-91fd-31396599af3a)  
  \
@@ -127,7 +128,7 @@ Jetzt zum VIS.Editor wechseln und die View 28_E3DC_PV_Diagramm öffnen auf das W
  \
  \
 ***
-Für die nächsten Diagramme werde ich nur noch die Einstellungen für den Flot Editor zeigen, da sich der rest wiederholt.  
+Für die nächsten Diagramme werde ich nur noch die Einstellungen für den Flot Editor zeigen, da sich der Rest wiederholt.  
 Wenn ein Reiter bei den Bildern fehlt, dann weil dort keine Einstellungen vorgenommen wurden.  
  \
  \
