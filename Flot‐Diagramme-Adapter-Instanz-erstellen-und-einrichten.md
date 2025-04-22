@@ -116,8 +116,8 @@ Einstellungen im Reiter Optionen:
  \
  \
 
-1 Mit dem Button Vorschau aktualisieren, kann man sich nach jeder Änderung eine aktuelle Vorschau erstellen lassen.  
-2 Wenn dann alles eingestellt ist, auf Speichern klicken und 3 den Link in der Mitte kopieren  
+1. Mit dem Button Vorschau aktualisieren, kann man sich nach jeder Änderung eine aktuelle Vorschau erstellen lassen.  
+2. Wenn dann alles eingestellt ist, auf Speichern klicken und 3. den Link in der Mitte kopieren  
 Darauf achten das auch der ganze Link kopiert wird, da dieser sehr lang ist, muss nach unten gescrollt werden:  
  \
  \
