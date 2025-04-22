@@ -119,14 +119,12 @@ Darauf achten das auch der ganze Link kopiert wird, da dieser sehr lang ist, mus
 ![grafik](https://github.com/user-attachments/assets/4ebbcf94-c5c4-4514-91fd-31396599af3a)<br><br>
 Jetzt zum VIS.Editor wechseln und die View 28_E3DC_PV_Diagramm öffnen auf das Widget basic - iFrame klicken und den Link bei Quelle einfügen:  
  \
-![grafik](https://github.com/user-attachments/assets/2937ed09-1773-4d5d-b7d8-66bd62fc7969)  
- \
- \
+![grafik](https://github.com/user-attachments/assets/2937ed09-1773-4d5d-b7d8-66bd62fc7969)<br><br><br>
+
 ***
 Für die nächsten Diagramme werde ich nur noch die Einstellungen für den Flot Editor zeigen, da sich der Rest wiederholt.  
-Wenn ein Reiter bei den Bildern fehlt, dann weil dort keine Einstellungen vorgenommen wurden.  
- \
- \
+Wenn ein Reiter bei den Bildern fehlt, dann weil dort keine Einstellungen vorgenommen wurden.<br><br><br>
+
 3 Diagramme für die View 28_E3DC_String_Diagramme:  
 ![grafik](https://github.com/user-attachments/assets/10e1e552-5495-4c60-854d-294b5bee6fbf)  
  \
