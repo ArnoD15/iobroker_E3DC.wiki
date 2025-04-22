@@ -98,6 +98,7 @@ Hier müssen unter ID von oben nach unten folgende Objekt-IDs ausgewählt werden
 * e3dc-rscp.0.EMS.STATUS_4
 * e3dc-rscp.0.EMS.STATUS_7
 * modbus.2.holdingRegisters.40  
+
  \
 ![grafik](https://github.com/user-attachments/assets/c43a3dbd-4332-4234-afc9-2bc33005fa46)  
  \
