@@ -128,9 +128,9 @@ Wenn ein Reiter bei den Bildern fehlt, dann weil dort keine Einstellungen vorgen
 ### View 28_E3DC_String_Diagramme:  
 
 (enthält drei Diagramme)  
-![grafik](https://github.com/user-attachments/assets/10e1e552-5495-4c60-854d-294b5bee6fbf)  
- \
- \
+
+![grafik](https://github.com/user-attachments/assets/10e1e552-5495-4c60-854d-294b5bee6fbf)<br><br>  
+
 Einstellungen Flot:  
 
 **1.Diagramm:**
