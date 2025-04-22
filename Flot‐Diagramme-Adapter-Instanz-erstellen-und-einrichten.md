@@ -125,7 +125,9 @@ Jetzt zum VIS.Editor wechseln und die View 28_E3DC_PV_Diagramm öffnen auf das W
 Für die nächsten Diagramme werde ich nur noch die Einstellungen für den Flot Editor zeigen, da sich der Rest wiederholt.  
 Wenn ein Reiter bei den Bildern fehlt, dann weil dort keine Einstellungen vorgenommen wurden.<br><br><br>
 
-3 Diagramme für die View 28_E3DC_String_Diagramme:  
+### View 28_E3DC_String_Diagramme:  
+
+(enthält drei Diagramme)  
 ![grafik](https://github.com/user-attachments/assets/10e1e552-5495-4c60-854d-294b5bee6fbf)  
  \
  \
