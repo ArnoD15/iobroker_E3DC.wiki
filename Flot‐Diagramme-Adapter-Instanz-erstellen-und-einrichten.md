@@ -85,8 +85,7 @@ Die Einstellungen für das PV-Diagramm sind nur Beispiele und können natürlich
  \
 Einstellungen im Reiter Eingangsdaten.  
 Hier müssen unter ID von oben nach unten folgende Objekt-IDs ausgewählt werden, wenn vorhanden:  
- \  
-
+ \
 * e3dc-rscp.0.EMS.POWER_HOME
 * 3dc-rscp.0.EMS.POWER_BAT
 * e3dc-rscp.0.EMS.POWER_PV
