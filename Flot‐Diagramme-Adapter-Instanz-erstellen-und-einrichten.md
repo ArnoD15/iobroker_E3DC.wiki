@@ -118,7 +118,6 @@ Einstellungen im Reiter Optionen:
 2. Wenn dann alles eingestellt ist, auf Speichern klicken und 3. den Link in der Mitte kopieren  
 Darauf achten das auch der ganze Link kopiert wird, da dieser sehr lang ist, muss nach unten gescrollt werden:
   
- \
 ![grafik](https://github.com/user-attachments/assets/4ebbcf94-c5c4-4514-91fd-31396599af3a)  
  \
  \
