@@ -121,9 +121,31 @@ Darauf achten das auch der ganze Link kopiert wird, da dieser sehr lang ist, mus
  \
 Jetzt zum VIS.Editor wechseln und die View 28_E3DC_PV_Diagramm öffnen auf das Widget basic - iFrame klicken und den Link bei Quelle einfügen:  
  \
-![grafik](https://github.com/user-attachments/assets/2937ed09-1773-4d5d-b7d8-66bd62fc7969)
+![grafik](https://github.com/user-attachments/assets/2937ed09-1773-4d5d-b7d8-66bd62fc7969)  
+ \
+ \
+Für die nächsten Diagramme werde ich nur noch die Einstellungen für den Flot Editor zeigen, da sich der rest wiederholt.  
+Wenn ein Reiter bei den Bildern fehlt, dann weil dort keine Einstellungen vorgenommen wurden.  
+ \
+ \
+3 Diagramme für die View 28_E3DC_String_Diagramme:  
+![grafik](https://github.com/user-attachments/assets/10e1e552-5495-4c60-854d-294b5bee6fbf)  
+ \
+ \
+Einstellungen Flot:  
+![grafik](https://github.com/user-attachments/assets/1a23dbbb-63f1-4d47-86fd-cc2c7d63bde6)
+![grafik](https://github.com/user-attachments/assets/4789ace9-f746-4851-9169-43d15f100bb1)  
+![grafik](https://github.com/user-attachments/assets/7560eca4-8c01-469b-8ccb-e50e66998c4c)
+![grafik](https://github.com/user-attachments/assets/53aeb5b4-d93c-4c54-befb-8ca0665977dd)  
+Reiter Zeit und Optionen gleiche Einstellung  
 
+![grafik](https://github.com/user-attachments/assets/1937920e-c0d1-4770-800d-604aed30bbb2)  
+Reiter Zeit und Optionen gleiche Einstellung  
  
+
+
+
+
 
 
 
