@@ -68,7 +68,7 @@ Das muss jetzt für folgende Objekt-ID's wiederholt werden, wenn vorhanden:
 * e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.00
 * e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.01
 * e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.02
-* e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.03  
+* e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.03  \*
  \
  \
 Wenn alle aktiviert wurden, dann zu der Flot Instanz wechseln und den Flot Editor öffnen, indem mann auf den Pfeil klickt:  
