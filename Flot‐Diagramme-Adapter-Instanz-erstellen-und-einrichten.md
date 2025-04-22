@@ -130,21 +130,17 @@ Wenn ein Reiter bei den Bildern fehlt, dann weil dort keine Einstellungen vorgen
  \
  \
 Einstellungen Flot:  
-(Reiter Zeit und Optionen haben bei allen drei Diagramme die gleiche Einstellung)<br><br>  
 
-1.Diagramm:  
- 
+1.Diagramm: 
 ![grafik](https://github.com/user-attachments/assets/53aeb5b4-d93c-4c54-befb-8ca0665977dd)<br><br>
 
-2.Diagramm:  
-
+2.Diagramm:
 ![grafik](https://github.com/user-attachments/assets/1a23dbbb-63f1-4d47-86fd-cc2c7d63bde6)<br><br>
 
-3.Diagramm:  
-
+3.Diagramm:
 ![grafik](https://github.com/user-attachments/assets/1937920e-c0d1-4770-800d-604aed30bbb2)<br><br>  
 
-Einstellungen für alle drei Diagramme:  
+Reiter Zeit und Optionen haben bei allen drei Diagramme die gleiche Einstellung:  
 
 ![grafik](https://github.com/user-attachments/assets/4789ace9-f746-4851-9169-43d15f100bb1)  
 
