@@ -78,7 +78,7 @@ Wenn alle aktiviert wurden, dann zu der Flot Instanz wechseln und den Flot Edito
  \
 Hier ein neues Diagramm erstellen und einen Ausagekräftigen Namen vergeben z.B. PV Leistung für das PV-Diagramm:  
 ![grafik](https://github.com/user-attachments/assets/9c6cf60e-ca17-48f4-8873-e04ec665fc45)  
- \ 
+ \
  \
 Die Einstellungen für das PV-Diagramm sind nur Beispiele und können natürlich individuell angepasst werden.  
  \
