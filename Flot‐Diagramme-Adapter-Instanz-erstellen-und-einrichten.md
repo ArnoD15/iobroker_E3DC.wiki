@@ -70,15 +70,13 @@ Das muss jetzt für folgende Objekt-ID's wiederholt werden, wenn vorhanden:
 * e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.02
 * e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.03  
 
+<br><br>
+Wenn alle aktiviert wurden, dann zu der Flot Instanz wechseln und den Flot Editor öffnen, indem mann auf den Pfeil klickt:<br>
+
+![grafik](https://github.com/user-attachments/assets/c7d76d37-18cd-40bb-bd62-b701aec6bd2a)<br><br>
 ***
 
- \
- \
-Wenn alle aktiviert wurden, dann zu der Flot Instanz wechseln und den Flot Editor öffnen, indem mann auf den Pfeil klickt:  
- \
-![grafik](https://github.com/user-attachments/assets/c7d76d37-18cd-40bb-bd62-b701aec6bd2a)  
- \
- \
+### View 28_E3DC_PV_Diagramm:
 Hier ein neues Diagramm erstellen und einen Ausagekräftigen Namen vergeben z.B. PV Leistung für das PV-Diagramm:  
 ![grafik](https://github.com/user-attachments/assets/9c6cf60e-ca17-48f4-8873-e04ec665fc45)  
  \
