@@ -112,9 +112,7 @@ Einstellungen im Reiter Zeit:
  \
  \
 Einstellungen im Reiter Optionen:  
-![grafik](https://github.com/user-attachments/assets/1e5eb917-8f1b-4aae-91ab-d0f5cc669185)  
- \
- \  
+![grafik](https://github.com/user-attachments/assets/1e5eb917-8f1b-4aae-91ab-d0f5cc669185)<br><br>
 
 1. Mit dem Button Vorschau aktualisieren, kann man sich nach jeder Änderung eine aktuelle Vorschau erstellen lassen.  
 2. Wenn dann alles eingestellt ist, auf Speichern klicken und 3. den Link in der Mitte kopieren  
