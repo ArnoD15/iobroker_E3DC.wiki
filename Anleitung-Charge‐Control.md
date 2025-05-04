@@ -10,11 +10,15 @@ Mit der Steuerung soll erreicht werden, dass der Batteriespeicher möglichst sch
 ### Benötigte Adapter für Charge-Control:
 Es werden folgende Adapter für das Skript Charge-Control benötigt:
 
-![grafik](https://github.com/user-attachments/assets/3564947c-0cce-48f9-9b0b-30a8a3b4bb85)
-![grafik](https://github.com/user-attachments/assets/d94b37d4-9ae7-43ca-972e-2c2fe138285f)
+<img src="https://github.com/user-attachments/assets/cf96e900-2aa9-4a2d-8324-0fcb71932018" width="180" />
+<img src="https://github.com/user-attachments/assets/648b108a-a93f-40b3-94d0-c24c83191bc7" width="180" />
 
 Für die View Beispiele in VIS werden noch folgende Adapter benötigt:  
-![grafik](https://github.com/user-attachments/assets/1528ef6e-e4cd-4a3b-ba09-0c8f2641906f)
+
+<img src="https://github.com/user-attachments/assets/61643a90-9cab-4a3a-95d4-b0711873d81a" width="180" /> 
+<img src="https://github.com/user-attachments/assets/1a9a4c99-db52-46a1-8af1-2e9f6e7f4ace" width="180" /> 
+<img src="https://github.com/user-attachments/assets/5df55c51-1854-4122-bb1c-1b12325b85d8" width="180" />  
+<img src="https://github.com/user-attachments/assets/084f0671-bcd3-417d-b22a-ed3b606f0466" width="180" />
 
 Beispiel View zum Importieren findet ihr auf GitHub [View Import Dateien VIS](https://github.com/ArnoD15/iobroker_E3DC/tree/9c753123945df02209693359d48be1f3768c3cf1/View%20Import%20Dateien%20VIS)
 
