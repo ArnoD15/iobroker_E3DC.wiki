@@ -131,19 +131,19 @@ Wenn ein Reiter bei den Bildern fehlt, dann weil dort keine Einstellungen vorgen
 
 Einstellungen Flot:  
 
-**1.Diagramm:**
+**Objekt-IDs 1.Diagramm:**
 * e3dc-rscp.0.PVI.PVI_0.String_0.DC_VOLTAGE
 * e3dc-rscp.0.PVI.PVI_0.String_1.DC_VOLTAGE
 
 ![grafik](https://github.com/user-attachments/assets/53aeb5b4-d93c-4c54-befb-8ca0665977dd)<br><br>
 
-**2.Diagramm:**
+**Objekt-IDs 2.Diagramm:**
 * e3dc-rscp.0.PVI.PVI_0.String_0.DC_POWER
 * e3dc-rscp.0.PVI.PVI_0.String_1.DC_POWER
 
 ![grafik](https://github.com/user-attachments/assets/1a23dbbb-63f1-4d47-86fd-cc2c7d63bde6)<br><br>
 
-**3.Diagramm:**
+**Objekt-IDs 3.Diagramm:**
 * e3dc-rscp.0.PVI.PVI_0.Phase_0.AC_POWER
 * e3dc-rscp.0.PVI.PVI_0.Phase_1.AC_POWER
 * e3dc-rscp.0.PVI.PVI_0.Phase_2.AC_POWER
@@ -154,11 +154,45 @@ Reiter Zeit und Optionen haben bei allen drei Diagramme die gleiche Einstellung:
 
 ![grafik](https://github.com/user-attachments/assets/4789ace9-f746-4851-9169-43d15f100bb1)  
 
-![grafik](https://github.com/user-attachments/assets/7560eca4-8c01-469b-8ccb-e50e66998c4c)<br><br>
- 
-****
+![grafik](https://github.com/user-attachments/assets/7560eca4-8c01-469b-8ccb-e50e66998c4c)<br><br><br>
 
+### View 28_E3DC_WR_Diagramm:  
 
+![grafik](https://github.com/user-attachments/assets/009be79d-5759-420d-b8fe-fe58b11239b6)<br><br>  
+
+Einstellungen Flot:  
+
+**Objekt-IDs:**
+* e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.00
+* e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.01
+* e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.02
+* e3dc-rscp.0.PVI.PVI_0.TEMPERATURE.03  
+
+In meiner Darstellung ist noch ein Temperatursensor enthalten, der auch die Raumfeuchte misst.<br><br>
+![grafik](https://github.com/user-attachments/assets/3c091bd7-3a6f-4a6f-a3b4-754ad561eee9)
+![grafik](https://github.com/user-attachments/assets/b4557ee6-19b1-4496-8f21-6d235c0afc1c)
+![grafik](https://github.com/user-attachments/assets/55fd50be-7260-45f1-9982-8a3d89652cee)
+![grafik](https://github.com/user-attachments/assets/40c45995-9c9e-4d69-b688-a4b93e97152e)<br><br><br>
+
+### View 28_E3DC_SOH_Diagramm:  
+
+![grafik](https://github.com/user-attachments/assets/490b1440-2411-4ec7-a583-6f7af1633c34)<br><br>  
+
+Einstellungen Flot:  
+
+**Objekt-IDs wenn vorhanden:**
+* e3dc-rscp.0.BAT.BAT_0.DCB_0.DCB_SOH
+* e3dc-rscp.0.BAT.BAT_0.DCB_1.DCB_SOH
+* e3dc-rscp.0.BAT.BAT_0.DCB_2.DCB_SOH
+* e3dc-rscp.0.BAT.BAT_1.DCB_0.DCB_SOH
+* e3dc-rscp.0.BAT.BAT_1.DCB_1.DCB_SOH
+* e3dc-rscp.0.BAT.BAT_1.DCB_2.DCB_SOH  
+
+![grafik](https://github.com/user-attachments/assets/14751aa4-4e2b-47f9-b76f-ee05fd43c218)
+![grafik](https://github.com/user-attachments/assets/f039a2c2-1058-4cf7-a493-63fbaadc14c3)  
+Hier muss jeder seine Garantiezeit für die Batterien einstellen:  
+![grafik](https://github.com/user-attachments/assets/b184e0b7-0029-4abd-820d-365e9be54faf)
+![grafik](https://github.com/user-attachments/assets/dc1126c7-0abf-4cc4-b319-a649ecaf0cf1)
 
 
 
