@@ -192,9 +192,44 @@ Einstellungen Flot:
 ![grafik](https://github.com/user-attachments/assets/f039a2c2-1058-4cf7-a493-63fbaadc14c3)  
 Hier muss jeder seine Garantiezeit für die Batterien einstellen:  
 ![grafik](https://github.com/user-attachments/assets/b184e0b7-0029-4abd-820d-365e9be54faf)
-![grafik](https://github.com/user-attachments/assets/dc1126c7-0abf-4cc4-b319-a649ecaf0cf1)
+![grafik](https://github.com/user-attachments/assets/dc1126c7-0abf-4cc4-b319-a649ecaf0cf1)<br><br><br>
 
+### View 28_E3DC_Zell_Temp_Diagramm:  
 
+(enthält bei mir sechs Diagramme)  
+
+![grafik](https://github.com/user-attachments/assets/2599cfdd-f5f4-4cf5-a02f-427dd7a934aa)<br><br>  
+
+Einstellungen Flot:  
+
+**Objekt-IDs 1.Diagramm:**
+* e3dc-rscp.0.BAT.BAT_0.DCB_0.DCB_CELL_TEMPERATURE.00
+* e3dc-rscp.0.BAT.BAT_0.DCB_0.DCB_CELL_TEMPERATURE.01
+* e3dc-rscp.0.BAT.BAT_0.DCB_0.DCB_CELL_TEMPERATURE.03
+* e3dc-rscp.0.BAT.BAT_0.DCB_0.DCB_CELL_TEMPERATURE.04
+
+![grafik](https://github.com/user-attachments/assets/2723d6aa-cdf3-4d3f-bbf8-53eb3799fab0)<br><br>
+
+**Objekt-IDs 2.Diagramm:**
+* e3dc-rscp.0.BAT.BAT_0.DCB_1.DCB_CELL_TEMPERATURE.00
+* e3dc-rscp.0.BAT.BAT_0.DCB_1.DCB_CELL_TEMPERATURE.01
+* e3dc-rscp.0.BAT.BAT_0.DCB_1.DCB_CELL_TEMPERATURE.03
+* e3dc-rscp.0.BAT.BAT_0.DCB_1.DCB_CELL_TEMPERATURE.04
+
+![grafik](https://github.com/user-attachments/assets/d5a22538-fd83-4951-b33c-56009aa47026)<br><br>
+
+**Objekt-IDs 3.Diagramm:**
+* e3dc-rscp.0.BAT.BAT_0.DCB_2.DCB_CELL_TEMPERATURE.00
+* e3dc-rscp.0.BAT.BAT_0.DCB_2.DCB_CELL_TEMPERATURE.01
+* e3dc-rscp.0.BAT.BAT_0.DCB_2.DCB_CELL_TEMPERATURE.03
+* e3dc-rscp.0.BAT.BAT_0.DCB_2.DCB_CELL_TEMPERATURE.04
+
+![grafik](https://github.com/user-attachments/assets/9cbe9dd9-1c60-4612-b05d-8d4ab02e234f)<br><br>
+
+Die restlichen Batterien werden gleich aufgebaut und spare ich mir hier :-)  
+Diese Einstellungen sind bei allen Diagramme wieder gleich:  
+![grafik](https://github.com/user-attachments/assets/e959db1d-dd33-4364-b1e8-3130b7571e07)
+![grafik](https://github.com/user-attachments/assets/bc41fa0f-b1eb-4c85-baca-2ed1770d5f1d)
 
 
 
