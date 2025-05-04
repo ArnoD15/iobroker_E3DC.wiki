@@ -1,8 +1,11 @@
-### Installation vom Javascript Adapter:  <br><br><br>
+### Installation vom Javascript Adapter:  <br>
 
+Javascript Adapter suchen und auf die drei Punkte klicken.<br><br>
+<img src="https://github.com/user-attachments/assets/897280e4-7fe7-4ffc-abdb-7caa5bee9d88" width="180" />
 
+Über das plus Symbol eine neue Instanz installieren.<br>
 
-
+<img src="https://github.com/user-attachments/assets/740e2260-5e92-4bd2-9154-c5401c89adb7" width="180" /><br>
 
 In den Einstellungen der Javascript Instanz müssen folgende zusätzliche NPM-Module eingetragen werden:  
 **tail, is-it-bst, axios**
