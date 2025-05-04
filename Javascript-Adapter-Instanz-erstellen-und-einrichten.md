@@ -1,6 +1,7 @@
-### Installation vom Skript Charge-Control:  
- \
-Das Skript findet ihr auf GitHub [https://github.com/ArnoD15/iobroker_E3DC](https://github.com/ArnoD15/iobroker_E3DC)  
+### Installation vom Javascript Adapter:  <br><br><br>
+
+
+
 
 
 In den Einstellungen der Javascript Instanz müssen folgende zusätzliche NPM-Module eingetragen werden:  
@@ -12,5 +13,8 @@ Einstellungen der Javascript Instanz öffnen:
  \
 In der Zeile "Additional npm modules" die drei Module Manuel eintragen:  
  \
-![grafik](https://github.com/user-attachments/assets/39adb90c-131b-41f0-8f58-daa20d24ebfe)
+![grafik](https://github.com/user-attachments/assets/39adb90c-131b-41f0-8f58-daa20d24ebfe)<br><br><br>
  
+### Installation vom Skript Charge-Control:  
+
+Das Skript findet ihr auf GitHub [https://github.com/ArnoD15/iobroker_E3DC](https://github.com/ArnoD15/iobroker_E3DC)  
