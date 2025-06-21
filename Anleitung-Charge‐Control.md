@@ -1,12 +1,14 @@
 
 
-### Ziel der Steuerung ist:
-Mit der Steuerung soll erreicht werden, dass der Batteriespeicher möglichst schonend geladen wird, um die Lebensdauer zu erhöhen
+## Ziel der Steuerung
 
-* Speicher soll nie längere Zeit auf 100 % geladen werden oder auf 0 % entladen werden.
-* Möglichst niedrige, gleichmäßige Ladeleistung beim Laden.
-* PV-Überschuss soll gespeichert werden, um nicht in die 70 % Abriegelung zu kommen.
-* Bei Überschreitung WR Begrenzung soll Überschuss in die Batterie gespeichert werden.
+Das Ziel der Steuerung besteht darin, den Batteriespeicher möglichst schonend zu laden, um dessen Lebensdauer zu erhöhen.  
+
+- Der Speicher soll nie über längere Zeit vollständig auf **100 %** geladen oder auf **0 %** entladen werden.
+- Die Ladeleistung soll möglichst **niedrig und gleichmäßig** sein.
+- **PV-Überschuss** soll gespeichert werden, um eine Abregelung bei **70 % Einspeisung** zu vermeiden.
+- Eine **Notstromreserve** soll erhalten bleiben, ohne dass die Batterie jeden Monat einmal vollständig entladen und geladen wird.  
+
 ### Benötigte Adapter für Charge-Control:
 Es werden folgende Adapter für das Skript Charge-Control benötigt:
 
